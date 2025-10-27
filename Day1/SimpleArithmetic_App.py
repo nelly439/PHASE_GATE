@@ -10,7 +10,7 @@ choice = input("Enter choice: ")
 
 questions = 0
 answer = 0
-random.randint(menu = 1)
+menu = 1
 while menu <= 10 :
 	match choice:
 		case "1":
